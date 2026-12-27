@@ -1,2 +1,2 @@
-const name: string = 'Олег';
+const name: string = 'Анатолий';
 export default name;
