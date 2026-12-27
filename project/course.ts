@@ -1,2 +1,2 @@
-const course: string = '"Автоматизированному тестированию на Javascript"';
+const course: string = '"Автоматизированному тестированию на C#"';
 export default course;
