@@ -1,4 +1,4 @@
 node_modules
 dist
 
-!dist/name.js.map
+!dist\name.js.map
