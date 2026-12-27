@@ -1,4 +1,9 @@
+#игнорирует весь node modules
 node_modules
+
+#игнорирует всё внутри dist
+#dist/*
 dist
 
+# исключает от игнора конкретно name.js.map
 !dist/name.js.map
